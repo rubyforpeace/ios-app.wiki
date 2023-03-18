@@ -10,5 +10,5 @@ In Summary, we use the following functions from the react navigation library:
 
 **Drawer Navigator** -> Shows a fly-out menu from one side of the device
 
-![Screenshot from 2023-03-14 23-12-20](https://user-images.githubusercontent.com/86758440/225196224-a51ab863-6413-4be1-9107-a6b632d67cf2.png)
-![Screenshot from 2023-03-14 23-15-46](https://user-images.githubusercontent.com/86758440/225196247-e4e8d612-24da-4a80-af34-9a2930d5311d.png)
+![Screenshot from 2023-03-17 23-39-09](https://user-images.githubusercontent.com/86758440/226083154-f2a2cd16-8c7c-4f5d-9699-4288b6a72e9f.png)
+![Screenshot from 2023-03-17 23-39-46](https://user-images.githubusercontent.com/86758440/226083159-17371e33-83c5-466c-8e10-5f7e3f00619c.png)
