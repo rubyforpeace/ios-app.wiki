@@ -1,0 +1,1 @@
+State management done using useContext and useReducer hooks.
