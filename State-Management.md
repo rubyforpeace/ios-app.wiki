@@ -1,4 +1,5 @@
 State management done using useContext and useReducer hooks.
+This design pattern is used -> https://react.dev/learn/scaling-up-with-reducer-and-context
 
 # AuthContext
 For handling authentication flow in our app.
